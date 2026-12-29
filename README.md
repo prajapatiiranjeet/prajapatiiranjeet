@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
-  <img alt="prajapatiiranjeet — Backend Developer" width="100%" src="art/header-light.svg">
+  <img alt="prajapatiiranjeet — Backend Developer" width="100%" src="art/header-dark.svg">
 </picture>
 
 <div align="center">
