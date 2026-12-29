@@ -1,12 +1,9 @@
 <div align="center">
-  <h1>Hi, I'm Ranjeet Prajapati 👋</h1>
-  <p><strong>Backend Software Engineer · Java · Spring Boot · Applied AI</strong></p>
-  <p>Open to backend engineering internships</p>
-  <p>
-    <a href="mailto:ranjeet75504@gmail.com">ranjeet75504@gmail.com</a> ·
-    <a href="https://www.linkedin.com/in/ranjeet-prajapati-286956394/">LinkedIn</a> ·
-    <a href="https://github.com/prajapatiiranjeet">GitHub</a> ·
-    <a href="https://instagram.com/prajapatii_ranjeet">Instagram</a>
+ <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+  <img alt="prajapatiiranjeet" src="art/header-light.svg">
+</picture>
+
   </p>
 </div>
 
