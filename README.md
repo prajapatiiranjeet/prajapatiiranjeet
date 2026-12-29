@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
   <img alt="prajapatiiranjeet — Backend Developer" width="100%" src="header-dark.svg">
 </picture>
 
